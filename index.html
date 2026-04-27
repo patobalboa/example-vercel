@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NexusCloud — Consultora TI especializada en automatización de procesos y arquitectura cloud. Transformamos tu empresa con soluciones tecnológicas de vanguardia." />
+  <title>NexusCloud | Consultora TI · Automatización & Cloud</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand">
+        <span class="brand-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="url(#brand-grad)"/>
+            <path d="M8 16l5 5 11-11" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="brand-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366f1"/>
+                <stop offset="1" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">Nexus<span class="brand-accent">Cloud</span></span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Menú principal">
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#tecnologias" class="nav-link">Tecnologías</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#proceso" class="nav-link">Proceso</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary navbar__cta">Hablar con un experto</a>
+
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__particles" id="particles"></div>
+    <div class="container hero__content">
+      <div class="hero__badge animate-in">
+        <span class="badge-dot"></span>
+        Consultora TI · Automatización &amp; Cloud
+      </div>
+      <h1 class="hero__headline animate-in">
+        Arquitectura Cloud<br />
+        <span class="text-gradient">sin límites.</span><br />
+        Automatización<br />
+        <span class="text-gradient">inteligente.</span>
+      </h1>
+      <p class="hero__sub animate-in">
+        Diseñamos, migramos y optimizamos infraestructuras cloud de alto rendimiento.
+        Automatizamos sus procesos de negocio para escalar con confianza y velocidad.
+      </p>
+      <div class="hero__actions animate-in">
+        <a href="#servicios" class="btn btn--primary btn--lg">Explorar servicios</a>
+        <a href="#proceso" class="btn btn--ghost btn--lg">Ver metodología</a>
+      </div>
+      <div class="hero__stats animate-in">
+        <div class="stat">
+          <span class="stat__number" data-target="150">0</span><span class="stat__symbol">+</span>
+          <span class="stat__label">Proyectos entregados</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="99">0</span><span class="stat__symbol">%</span>
+          <span class="stat__label">Uptime garantizado</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="40">0</span><span class="stat__symbol">%</span>
+          <span class="stat__label">Reducción de costos promedio</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" data-target="8">0</span><span class="stat__symbol">+</span>
+          <span class="stat__label">Años de experiencia</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="section services" id="servicios">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">¿Qué hacemos?</span>
+        <h2 class="section-title">Servicios especializados<br /><span class="text-gradient">de alto impacto</span></h2>
+        <p class="section-desc">Desde la estrategia hasta la implementación, acompañamos cada etapa de su transformación digital.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-card__icon service-card__icon--purple">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 24h4m16 0h4M24 12v4m0 16v4M17 17l3 3m8 8 3 3M17 31l3-3m8-8 3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"/><rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-card__title">Arquitectura Cloud</h3>
+          <p class="service-card__desc">Diseñamos infraestructuras multi-cloud y híbridas con alta disponibilidad, seguridad y escalabilidad automática.</p>
+          <ul class="service-card__list">
+            <li>Diseño Well-Architected Framework</li>
+            <li>Migración y lift-and-shift</li>
+            <li>Multi-cloud (AWS · Azure · GCP)</li>
+            <li>Cost optimization continuo</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-card__icon service-card__icon--cyan">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 34l8-16 6 10 5-8 5 8 8-16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-card__title">Automatización de Procesos</h3>
+          <p class="service-card__desc">Eliminamos tareas repetitivas e ineficientes con workflows inteligentes, RPA y pipelines de CI/CD automatizados.</p>
+          <ul class="service-card__list">
+            <li>RPA con UiPath / Power Automate</li>
+            <li>Pipelines CI/CD (GitLab · GitHub Actions)</li>
+            <li>Orquestación con Apache Airflow</li>
+            <li>Automatización de pruebas</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-card__icon service-card__icon--emerald">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M16 28s2-4 8-4 8 4 8 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="18" r="4" stroke="currentColor" stroke-width="2"/><rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="2"/><path d="M10 38h28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="service-card__title">DevOps &amp; SRE</h3>
+          <p class="service-card__desc">Implementamos cultura DevOps y prácticas SRE para aumentar la velocidad de entrega con confiabilidad operacional.</p>
+          <ul class="service-card__list">
+            <li>Kubernetes &amp; contenedores Docker</li>
+            <li>Infrastructure as Code (Terraform)</li>
+            <li>Observabilidad y monitoreo 24/7</li>
+            <li>Incident management (SLO/SLA)</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="300">
+          <div class="service-card__icon service-card__icon--orange">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 10v8m-7 3-6-6m27 6-6-6M10 24h8m20 0h-8m-3 7 6 6M17 31l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2"/><rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-card__title">Seguridad Cloud</h3>
+          <p class="service-card__desc">Arquitecturas Zero Trust, gestión de identidades y cumplimiento normativo para proteger sus activos digitales.</p>
+          <ul class="service-card__list">
+            <li>Zero Trust Architecture</li>
+            <li>IAM &amp; gestión de secretos</li>
+            <li>Auditorías y pentesting</li>
+            <li>Cumplimiento ISO 27001 / SOC2</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="400">
+          <div class="service-card__icon service-card__icon--pink">
+            <svg viewBox="0 0 48 48" fill="none"><ellipse cx="24" cy="18" rx="14" ry="6" stroke="currentColor" stroke-width="2"/><path d="M10 18v6c0 3.314 6.268 6 14 6s14-2.686 14-6v-6" stroke="currentColor" stroke-width="2"/><path d="M10 24v6c0 3.314 6.268 6 14 6s14-2.686 14-6v-6" stroke="currentColor" stroke-width="2"/><rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-card__title">Data &amp; Analytics</h3>
+          <p class="service-card__desc">Plataformas de datos cloud-native, pipelines ETL automatizados y dashboards para decisiones basadas en datos.</p>
+          <ul class="service-card__list">
+            <li>Data Lakes y Data Warehouses</li>
+            <li>Pipelines ETL/ELT automatizados</li>
+            <li>BI con Power BI / Looker</li>
+            <li>Streaming con Kafka / Kinesis</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal" data-delay="500">
+          <div class="service-card__icon service-card__icon--indigo">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M20 14h-6a4 4 0 0 0-4 4v12a4 4 0 0 0 4 4h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M28 14h6a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4h-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4" y="4" width="40" height="40" rx="8" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="service-card__title">Consultoría Estratégica</h3>
+          <p class="service-card__desc">Assessment tecnológico, hoja de ruta cloud y acompañamiento ejecutivo para alinear TI con los objetivos del negocio.</p>
+          <ul class="service-card__list">
+            <li>Cloud Readiness Assessment</li>
+            <li>Roadmap de transformación digital</li>
+            <li>Capacitación y upskilling</li>
+            <li>Gestión del cambio tecnológico</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECNOLOGÍAS ===== -->
+  <section class="section technologies" id="tecnologias">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Stack tecnológico</span>
+        <h2 class="section-title">Trabajamos con las<br /><span class="text-gradient">mejores plataformas</span></h2>
+      </div>
+
+      <div class="tech__tabs reveal" role="tablist">
+        <button class="tech__tab active" data-tab="cloud" role="tab" aria-selected="true">Cloud</button>
+        <button class="tech__tab" data-tab="devops" role="tab" aria-selected="false">DevOps</button>
+        <button class="tech__tab" data-tab="automation" role="tab" aria-selected="false">Automatización</button>
+        <button class="tech__tab" data-tab="data" role="tab" aria-selected="false">Datos</button>
+      </div>
+
+      <div class="tech__content">
+        <div class="tech__panel active" id="tab-cloud">
+          <div class="tech__grid">
+            <div class="tech-item">
+              <div class="tech-item__logo aws">AWS</div>
+              <span>Amazon Web Services</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo azure">Az</div>
+              <span>Microsoft Azure</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo gcp">GCP</div>
+              <span>Google Cloud</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo k8s">K8s</div>
+              <span>Kubernetes</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo docker">🐳</div>
+              <span>Docker</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo tf">TF</div>
+              <span>Terraform</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech__panel" id="tab-devops">
+          <div class="tech__grid">
+            <div class="tech-item">
+              <div class="tech-item__logo github">GH</div>
+              <span>GitHub Actions</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo gitlab">GL</div>
+              <span>GitLab CI/CD</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo jenkins">JK</div>
+              <span>Jenkins</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo prometheus">Pr</div>
+              <span>Prometheus</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo grafana">Gr</div>
+              <span>Grafana</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo ansible">An</div>
+              <span>Ansible</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech__panel" id="tab-automation">
+          <div class="tech__grid">
+            <div class="tech-item">
+              <div class="tech-item__logo uipath">UI</div>
+              <span>UiPath</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo pa">PA</div>
+              <span>Power Automate</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo airflow">AF</div>
+              <span>Apache Airflow</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo n8n">n8n</div>
+              <span>n8n Workflows</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo python">PY</div>
+              <span>Python</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo lambda">λ</div>
+              <span>Serverless / Lambda</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech__panel" id="tab-data">
+          <div class="tech__grid">
+            <div class="tech-item">
+              <div class="tech-item__logo snowflake">❄</div>
+              <span>Snowflake</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo databricks">DB</div>
+              <span>Databricks</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo kafka">KF</div>
+              <span>Apache Kafka</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo spark">SP</div>
+              <span>Apache Spark</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo powerbi">BI</div>
+              <span>Power BI</span>
+            </div>
+            <div class="tech-item">
+              <div class="tech-item__logo dbt">dbt</div>
+              <span>dbt Core</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="section about" id="nosotros">
+    <div class="container about__inner">
+      <div class="about__visual reveal">
+        <div class="about__terminal">
+          <div class="terminal__bar">
+            <span class="terminal__dot red"></span>
+            <span class="terminal__dot yellow"></span>
+            <span class="terminal__dot green"></span>
+            <span class="terminal__title">nexuscloud ~ deploy</span>
+          </div>
+          <div class="terminal__body" id="terminalBody">
+            <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cmd">terraform init</span></div>
+            <div class="terminal__line terminal__line--out">Initializing providers...</div>
+            <div class="terminal__line terminal__line--out success">✓ Providers initialized successfully</div>
+            <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cmd">terraform apply -auto-approve</span></div>
+            <div class="terminal__line terminal__line--out">Planning: 12 resources to create...</div>
+            <div class="terminal__line terminal__line--out success">Apply complete! Resources: 12 added</div>
+            <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cmd">kubectl get pods -n production</span></div>
+            <div class="terminal__line terminal__line--out">NAME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STATUS</div>
+            <div class="terminal__line terminal__line--out success">api-deployment-xyz&nbsp;&nbsp;&nbsp;&nbsp;Running ✓</div>
+            <div class="terminal__line terminal__line--out success">worker-deployment-abc&nbsp;Running ✓</div>
+            <div class="terminal__line"><span class="terminal__prompt">$</span> <span class="terminal__cursor">▋</span></div>
+          </div>
+        </div>
+        <div class="about__badge-float">
+          <div class="float-badge">
+            <span class="float-badge__icon">🏆</span>
+            <div>
+              <strong>AWS Partner</strong>
+              <small>Advanced Tier</small>
+            </div>
+          </div>
+          <div class="float-badge">
+            <span class="float-badge__icon">🔒</span>
+            <div>
+              <strong>ISO 27001</strong>
+              <small>Certificados</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__text reveal">
+        <span class="section-tag">Quiénes somos</span>
+        <h2 class="section-title">Ingenieros cloud<br /><span class="text-gradient">apasionados por</span><br />la excelencia</h2>
+        <p>Somos un equipo de ingenieros cloud, arquitectos de soluciones y especialistas en automatización con más de 8 años transformando empresas latinoamericanas y globales.</p>
+        <p>Creemos que la tecnología debe ser un catalizador del negocio, no una barrera. Por eso, cada solución que diseñamos combina rigor técnico con visión estratégica.</p>
+
+        <div class="about__values">
+          <div class="value-item">
+            <div class="value-item__icon">⚡</div>
+            <div>
+              <strong>Velocidad sin comprometer calidad</strong>
+              <p>Entregamos rápido con prácticas SRE y automatización exhaustiva.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-item__icon">🔍</div>
+            <div>
+              <strong>Transparencia total</strong>
+              <p>Comunicación clara en cada fase del proyecto, sin sorpresas.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-item__icon">🚀</div>
+            <div>
+              <strong>Orientados a resultados</strong>
+              <p>Métricas de negocio, no solo técnicas. Su éxito es el nuestro.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESO ===== -->
+  <section class="section process" id="proceso">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Metodología</span>
+        <h2 class="section-title">Proceso probado,<br /><span class="text-gradient">resultados predecibles</span></h2>
+        <p class="section-desc">Un framework iterativo que minimiza riesgos y maximiza el valor entregado desde el día uno.</p>
+      </div>
+
+      <div class="process__steps">
+        <div class="process-step reveal" data-delay="0">
+          <div class="process-step__number">01</div>
+          <div class="process-step__content">
+            <h3>Discovery &amp; Assessment</h3>
+            <p>Auditamos su infraestructura actual, identificamos brechas y oportunidades. Entregamos un informe ejecutivo con prioridades claras.</p>
+            <span class="process-step__duration">1–2 semanas</span>
+          </div>
+        </div>
+
+        <div class="process-step reveal" data-delay="150">
+          <div class="process-step__number">02</div>
+          <div class="process-step__content">
+            <h3>Diseño &amp; Arquitectura</h3>
+            <p>Creamos la arquitectura de destino con diagramas detallados, análisis de costo y plan de migración por fases.</p>
+            <span class="process-step__duration">2–3 semanas</span>
+          </div>
+        </div>
+
+        <div class="process-step reveal" data-delay="300">
+          <div class="process-step__number">03</div>
+          <div class="process-step__content">
+            <h3>Implementación Ágil</h3>
+            <p>Desarrollamos en sprints de 2 semanas con entregables concretos y demos al cliente para validación continua.</p>
+            <span class="process-step__duration">4–12 semanas</span>
+          </div>
+        </div>
+
+        <div class="process-step reveal" data-delay="450">
+          <div class="process-step__number">04</div>
+          <div class="process-step__content">
+            <h3>Optimización &amp; Handover</h3>
+            <p>Ajustamos costos, rendimiento y seguridad. Capacitamos a su equipo y documentamos todo para autonomía operacional.</p>
+            <span class="process-step__duration">2–4 semanas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIOS ===== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Clientes</span>
+        <h2 class="section-title">Lo que dicen<br /><span class="text-gradient">nuestros clientes</span></h2>
+      </div>
+
+      <div class="testimonials__track reveal">
+        <div class="testimonials__slider" id="testimonialsSlider">
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"NexusCloud transformó nuestra infraestructura legacy en una plataforma cloud-native en menos de 3 meses. Redujimos costos operativos en un 42% y el time-to-market cayó de semanas a horas."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">MR</div>
+              <div>
+                <strong>Martín Rivas</strong>
+                <span>CTO · FinTech Latam</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"Implementaron una plataforma de automatización que eliminó el 80% de nuestras tareas manuales en el ciclo de cierre contable. El ROI fue positivo desde el segundo mes."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">AL</div>
+              <div>
+                <strong>Andrea Lagos</strong>
+                <span>CFO · Grupo Retail Chile</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <blockquote>"Su equipo de arquitectura cloud diseñó nuestra solución con AWS de forma impecable. Alta disponibilidad global, seguridad robusta y un soporte que responde en minutos."</blockquote>
+            <div class="testimonial-card__author">
+              <div class="author-avatar">JP</div>
+              <div>
+                <strong>Jorge Pérez</strong>
+                <span>VP Engineering · SaaS B2B</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="testimonials__controls">
+          <button class="slider-btn" id="sliderPrev" aria-label="Anterior">&#8592;</button>
+          <div class="slider-dots" id="sliderDots">
+            <button class="slider-dot active" data-index="0" aria-label="Testimonio 1"></button>
+            <button class="slider-dot" data-index="1" aria-label="Testimonio 2"></button>
+            <button class="slider-dot" data-index="2" aria-label="Testimonio 3"></button>
+          </div>
+          <button class="slider-btn" id="sliderNext" aria-label="Siguiente">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section contact" id="contacto">
+    <div class="container contact__inner">
+
+      <div class="contact__info reveal">
+        <span class="section-tag">Contacto</span>
+        <h2 class="section-title">¿Listos para<br /><span class="text-gradient">transformar su empresa?</span></h2>
+        <p>Cuéntenos su desafío tecnológico. Agendamos una sesión gratuita de 45 minutos para explorar cómo podemos ayudarle.</p>
+
+        <div class="contact__channels">
+          <a href="mailto:hola@nexuscloud.cl" class="contact-channel">
+            <div class="contact-channel__icon">✉</div>
+            <div>
+              <strong>Email</strong>
+              <span>hola@nexuscloud.cl</span>
+            </div>
+          </a>
+          <a href="tel:+56912345678" class="contact-channel">
+            <div class="contact-channel__icon">📞</div>
+            <div>
+              <strong>Teléfono</strong>
+              <span>+56 9 1234 5678</span>
+            </div>
+          </a>
+          <div class="contact-channel">
+            <div class="contact-channel__icon">📍</div>
+            <div>
+              <strong>Oficina</strong>
+              <span>Santiago &amp; remoto global</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact__form-wrap reveal">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Nombre completo *</label>
+              <input type="text" id="name" name="name" placeholder="Juan García" required autocomplete="name" />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="company">Empresa *</label>
+              <input type="text" id="company" name="company" placeholder="Acme Corp" required autocomplete="organization" />
+              <span class="form-error" id="companyError"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email corporativo *</label>
+              <input type="email" id="email" name="email" placeholder="juan@empresa.com" required autocomplete="email" />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Teléfono</label>
+              <input type="tel" id="phone" name="phone" placeholder="+56 9 ..." autocomplete="tel" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Servicio de interés *</label>
+            <select id="service" name="service" required>
+              <option value="">Seleccione un servicio...</option>
+              <option value="cloud-architecture">Arquitectura Cloud</option>
+              <option value="automation">Automatización de Procesos</option>
+              <option value="devops">DevOps &amp; SRE</option>
+              <option value="security">Seguridad Cloud</option>
+              <option value="data">Data &amp; Analytics</option>
+              <option value="consulting">Consultoría Estratégica</option>
+            </select>
+            <span class="form-error" id="serviceError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Cuéntenos su desafío *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Describe brevemente tu proyecto o necesidad tecnológica..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full" id="submitBtn">
+            <span class="btn__text">Agendar sesión gratuita</span>
+            <span class="btn__loader" hidden>Enviando...</span>
+          </button>
+          <div class="form-success" id="formSuccess" hidden>
+            <span>✓</span> ¡Mensaje enviado! Le contactaremos en menos de 24 horas.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="navbar__brand">
+          <span class="brand-icon">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="url(#brand-grad2)"/><path d="M8 16l5 5 11-11" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="brand-grad2" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs></svg>
+          </span>
+          <span class="brand-name">Nexus<span class="brand-accent">Cloud</span></span>
+        </a>
+        <p>Transformamos empresas con arquitectura cloud y automatización inteligente.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn" class="social-link">in</a>
+          <a href="#" aria-label="Twitter/X" class="social-link">𝕏</a>
+          <a href="#" aria-label="GitHub" class="social-link">GH</a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Servicios</h4>
+          <a href="#servicios">Arquitectura Cloud</a>
+          <a href="#servicios">Automatización</a>
+          <a href="#servicios">DevOps &amp; SRE</a>
+          <a href="#servicios">Seguridad Cloud</a>
+          <a href="#servicios">Data &amp; Analytics</a>
+        </div>
+        <div class="footer__col">
+          <h4>Empresa</h4>
+          <a href="#nosotros">Quiénes somos</a>
+          <a href="#proceso">Metodología</a>
+          <a href="#">Blog técnico</a>
+          <a href="#">Casos de éxito</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer__col">
+          <h4>Tecnologías</h4>
+          <a href="#tecnologias">AWS</a>
+          <a href="#tecnologias">Microsoft Azure</a>
+          <a href="#tecnologias">Google Cloud</a>
+          <a href="#tecnologias">Kubernetes</a>
+          <a href="#tecnologias">Terraform</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 NexusCloud Consulting SpA · Todos los derechos reservados</span>
+        <div class="footer__legal">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos de servicio</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
